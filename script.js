@@ -1,167 +1,114 @@
-var modprj1 = document.getElementById("modproj1");
-var prodesc1 = document.getElementById("prodesc1");
-var span1 = document.getElementsByClassName("close1")[0];
+// ---------------------------------- RENDER KARTU ---------------------------------- //
+// Data diambil dari data.js (projects & team)
 
-prodesc1.onclick = function() {
-  modprj1.style.display = "block";
+const portfolioGrid = document.querySelector(".portfolio-grid");
+const teamGrid = document.querySelector(".team-grid");
+
+// Kelas animasi kartu tim bergantian: kanan, bawah, kiri (sama seperti sebelumnya)
+const teamAnimations = ["fadeinright", "fadeindown", "fadeinleft"];
+
+portfolioGrid.innerHTML = projects
+  .map(
+    (p, i) => `
+    <div class="portfolio-item" data-project="${i}">
+        <img src="${p.image}" alt="${p.title}">
+        <div class="portfolio-overlay">
+            <h4>${p.title}</h4>
+            <p>${p.summary}</p>
+            <span class="more">Lihat detail</span>
+        </div>
+    </div>
+`,
+  )
+  .join("");
+
+teamGrid.innerHTML = team
+  .map(
+    (m, i) => `
+    <div class="team-member ${teamAnimations[i % teamAnimations.length]}" data-member="${i}">
+        <img src="${m.photo}" alt="${m.name}">
+        <h4>${m.name}</h4>
+        <p>${m.role}</p>
+    </div>
+`,
+  )
+  .join("");
+
+// ---------------------------------- MODAL ---------------------------------- //
+// Satu modal proyek dan satu modal profil, isinya diganti sesuai kartu yang diklik
+
+const projectModal = document.getElementById("projectModal");
+const memberModal = document.getElementById("memberModal");
+
+function openModal(modal) {
+  modal.style.display = "block";
 }
 
-span1.onclick = function() {
-  modprj1.style.display = "none";
+function closeModal(modal) {
+  modal.style.display = "none";
 }
 
-window.onclick = function(event) {
-  if (event.target == modprj1) {
-    modprj1.style.display = "none";
+function showProject(index) {
+  const p = projects[index];
+  document.getElementById("projectTitle").textContent = p.title;
+  document.getElementById("projectImage").src = p.image;
+  document.getElementById("projectDesc").innerHTML = p.description
+    .map((t) => `<p>${t}</p>`)
+    .join("");
+  document.getElementById("projectDate").textContent = p.date;
+  openModal(projectModal);
+}
+
+function showMember(index) {
+  const m = team[index];
+  document.getElementById("memberPhoto").src = m.photo;
+  document.getElementById("memberName").textContent = m.name;
+  document.getElementById("memberBio").innerHTML = m.bio
+    .map((t) => `<p>${t}</p>`)
+    .join("");
+  document.getElementById("memberRole").textContent = m.role;
+  openModal(memberModal);
+}
+
+// Klik kartu -> buka modal (event delegation: satu listener per grid)
+portfolioGrid.addEventListener("click", (e) => {
+  const card = e.target.closest("[data-project]");
+  if (card) showProject(Number(card.dataset.project));
+});
+
+teamGrid.addEventListener("click", (e) => {
+  const card = e.target.closest("[data-member]");
+  if (card) showMember(Number(card.dataset.member));
+});
+
+// Tutup modal: klik tombol X, klik area gelap di luar kotak, atau tekan Esc
+document.addEventListener("click", (e) => {
+  if (e.target.classList.contains("modal-close")) {
+    closeModal(e.target.closest(".modal"));
+  } else if (e.target.classList.contains("modal")) {
+    closeModal(e.target);
   }
-}
+});
 
-
-var modprj2 = document.getElementById("modproj2");
-var prodesc2 = document.getElementById("prodesc2");
-var span2 = document.getElementsByClassName("close2")[0];
-
-prodesc2.onclick = function() {
-  modprj2.style.display = "block";
-}
-
-span2.onclick = function() {
-  modprj2.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprj2) {
-    modprj2.style.display = "none";
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    document.querySelectorAll(".modal").forEach(closeModal);
   }
-}
+});
 
+// ---------------------------------- NAVBAR (HAMBURGER) ---------------------------------- //
 
-var modprj3 = document.getElementById("modproj3");
-var prodesc3 = document.getElementById("prodesc3");
-var span3 = document.getElementsByClassName("close3")[0];
+const hamburger = document.querySelector(".hamburger");
+const navLinks = document.querySelector(".nav-links");
 
-prodesc3.onclick = function() {
-  modprj3.style.display = "block";
-}
+hamburger.addEventListener("click", () => {
+  hamburger.classList.toggle("active");
+  navLinks.classList.toggle("active");
+});
 
-span3.onclick = function() {
-  modprj3.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprj3) {
-    modprj3.style.display = "none";
-  }
-}
-
-// ----------------------------------PROJECT SECTION---------------------------------------- //
-// ^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^v^ //
-// ----------------------------------PROFILE SECTION---------------------------------------- //
-
-var modprf1 = document.getElementById("modprof1");
-var profdesc1 = document.getElementById("profdesc1");
-var spanprof1 = document.getElementsByClassName("closeprof1")[0];
-
-profdesc1.onclick = function() {
-  modprf1.style.display = "block";
-}
-
-spanprof1.onclick = function() {
-  modprf1.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprf1) {
-    modprf1.style.display = "none";
-  }
-}
-
-var modprf2 = document.getElementById("modprof2");
-var profdesc2 = document.getElementById("profdesc2");
-var spanprof2 = document.getElementsByClassName("closeprof2")[0];
-
-profdesc2.onclick = function() {
-  modprf2.style.display = "block";
-}
-
-spanprof2.onclick = function() {
-  modprf2.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprf2) {
-    modprf1.style.display = "none";
-  }
-}
-
-var modprf3 = document.getElementById("modprof3");
-var profdesc3 = document.getElementById("profdesc3");
-var spanprof3 = document.getElementsByClassName("closeprof3")[0];
-
-profdesc3.onclick = function() {
-  modprf3.style.display = "block";
-}
-
-spanprof3.onclick = function() {
-  modprf3.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprf3) {
-    modprf1.style.display = "none";
-  }
-}
-
-var modprf4 = document.getElementById("modprof4");
-var profdesc4 = document.getElementById("profdesc4");
-var spanprof4 = document.getElementsByClassName("closeprof4")[0];
-
-profdesc4.onclick = function() {
-  modprf4.style.display = "block";
-}
-
-spanprof4.onclick = function() {
-  modprf4.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprf4) {
-    modprf1.style.display = "none";
-  }
-}
-
-var modprf5 = document.getElementById("modprof5");
-var profdesc5 = document.getElementById("profdesc5");
-var spanprof5 = document.getElementsByClassName("closeprof5")[0];
-
-profdesc5.onclick = function() {
-  modprf5.style.display = "block";
-}
-
-spanprof5.onclick = function() {
-  modprf5.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprf5) {
-    modprf1.style.display = "none";
-  }
-}
-
-var modprf6 = document.getElementById("modprof6");
-var profdesc6 = document.getElementById("profdesc6");
-var spanprof6 = document.getElementsByClassName("closeprof6")[0];
-
-profdesc6.onclick = function() {
-  modprf6.style.display = "block";
-}
-
-spanprof6.onclick = function() {
-  modprf6.style.display = "none";
-}
-
-window.onclick = function(event) {
-  if (event.target == modprf6) {
-    modprf1.style.display = "none";
-  }
-}
+document.querySelectorAll(".nav-links a").forEach((link) =>
+  link.addEventListener("click", () => {
+    hamburger.classList.remove("active");
+    navLinks.classList.remove("active");
+  }),
+);

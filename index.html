@@ -1,395 +1,258 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>KDM - Kreasi Digital Mandiri</title>
-    <meta name="description" content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir.">
+    <meta
+      name="description"
+      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir."
+    />
 
-<meta property="og:url" content="https://kdm.web.id/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="KDM - Kreasi Digital Mandiri">
-<meta property="og:description" content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir.">
-<meta property="og:image" content="https://kdm.web.id/images/KDMlogo.png">
+    <meta property="og:url" content="https://kdm.web.id/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KDM - Kreasi Digital Mandiri" />
+    <meta
+      property="og:description"
+      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir."
+    />
+    <meta property="og:image" content="https://kdm.web.id/images/KDMlogo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="kdm.web.id" />
+    <meta property="twitter:url" content="https://kdm.web.id/" />
+    <meta name="twitter:title" content="KDM - Kreasi Digital Mandiri" />
+    <meta
+      name="twitter:description"
+      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir."
+    />
+    <meta
+      name="twitter:image"
+      content="https://kdm.web.id/images/KDMlogo.png"
+    />
 
-<meta name="twitter:card" content="summary_large_image">
-<meta property="twitter:domain" content="kdm.web.id">
-<meta property="twitter:url" content="https://kdm.web.id/">
-<meta name="twitter:title" content="KDM - Kreasi Digital Mandiri">
-<meta name="twitter:description" content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir.">
-<meta name="twitter:image" content="https://kdm.web.id/images/KDMlogo.png">
-
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-</head>
-<body>
-    <div class="scrollwatch"></div>
-
-    <nav>
-       <a href="#home" class="nav-logo">
-           <img src="images/KDMlogo.png" alt="KDM Logo">
-           <span class="navkdm">Kreasi Digital Mandiri</span>
-       </a>
-       <ul class="nav-links">
-           <li><a href="#home">Home</a></li>
-           <li><a href="#about">Tentang</a></li>
-           <li><a href="#services">Layanan</a></li>
-           <li><a href="#portfolio">Portofolio</a></li>
-           <li><a href="#team">Tim</a></li>
-           <li><a href="#contact">kontak</a></li>
-       </ul>
-       <div class="hamburger">
-           <span class="bar"></span>
-           <span class="bar"></span>
-           <span class="bar"></span>
-       </div>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="#home" class="nav-logo">
+        <img src="images/KDMlogo.png" alt="Logo KDM" />
+        <span>Kreasi Digital Mandiri</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#services">Layanan</a></li>
+        <li><a href="#portfolio">Portofolio</a></li>
+        <li><a href="#team">Tim</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Buka menu">
+        <span class="bar"></span><span class="bar"></span
+        ><span class="bar"></span>
+      </button>
     </nav>
 
-    <!-- Home Section -->
-    <header id="home" class="hero-section">
-        <div class="hero-content">
-            <h1 class="hero-title fadeintop">Solusi Digital Inovatif</h1>
-            <p class="hero-subtitle fadeinleft">Membangun software yang elegan dan efisien untuk meningkatkan bisnis Anda.</p>
-            <a href="#about" class="btn btn-primary fadeinup">Tentang Kami</a>
+    <header id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Aplikasi dan website yang rapi, kuat, dan mudah dipakai.</h1>
+          <p class="hero-lead">
+            Kreasi Digital Mandiri (KDM) adalah vendor software engineering.
+            Developer dan designer kami bekerja satu tim untuk membangun
+            aplikasi web dan mobile sesuai kebutuhan klien.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">Lihat portofolio</a>
+            <a href="#contact" class="btn btn-ghost">Hubungi kami</a>
+          </div>
         </div>
+        <aside class="hero-panel" aria-label="Proyek yang sudah dikerjakan">
+          <h2>Proyek yang sudah kami kerjakan</h2>
+          <!-- TODO: samakan dengan daftar di data.js kalau proyek bertambah -->
+          <a href="#portfolio"
+            ><strong>Simpel IQIS</strong
+            ><span>Sistem manajemen sekolah</span></a
+          >
+          <a href="#portfolio"
+            ><strong>IQIS Website</strong
+            ><span>Portal informasi unit pendidikan</span></a
+          >
+          <a href="#portfolio"
+            ><strong>Masdik IQIS</strong
+            ><span>Website masjid pendidikan</span></a
+          >
+        </aside>
+      </div>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <div class="section-title fadeinsizeup">
-                <h2>Tentang Kami</h2>
-                <h3>Apa itu KDM?</h3>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h4>Kreasi Digital Mandiri</h4>
-                    <p>
-                        KDM adalah vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir. Tim developer dan designer kami bekerja sama untuk membangun software yang tidak hanya estetik tapi juga tangguh dan efisien. Kami berkomitmen untuk mengikuti tren teknologi untuk menghadirkan produk yang mendorong kesuksesan bagi klien kami dalam lingkungan bisnis yang serba cepat.
-                    </p>
-                </div>
-                <div class="about-image">
-                    <img src="images/teknologia.png" alt="Technology">
-                </div>
-            </div>
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="section-head">
+          <h2>Tentang KDM</h2>
+          <p>
+            KDM adalah vendor software engineering yang berdedikasi menyediakan
+            solusi digital mutakhir. Kami mengikuti perkembangan teknologi
+            supaya produk yang kami buat membantu klien tetap unggul di
+            lingkungan bisnis yang bergerak cepat.
+          </p>
         </div>
+        <!-- TODO: tiga poin ini draf, minta konfirmasi ke Nu'man -->
+        <ul class="pillars">
+          <li>
+            <h3>Estetik</h3>
+            <p>Tampilan yang rapi dan mudah dipahami pengguna.</p>
+          </li>
+          <li>
+            <h3>Tangguh</h3>
+            <p>Kode yang stabil dan mudah dirawat.</p>
+          </li>
+          <li>
+            <h3>Efisien</h3>
+            <p>Proses kerja yang cepat dan sesuai kebutuhan klien.</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services-section">
-        <div class="container">
-            <div class="section-title fadeintop">
-                <h2>Layanan Kami</h2>
-                <h3>Apa yang Kami Sediakan</h3>
-            </div>
-            <div class="services-grid">
-                <div class="service-card fadeinright">
-                    <div class="service-icon"><i class="fas fa-code"></i></div>
-                    <h4>Software Custom</h4>
-                    <p>Solusi perangkat lunak yang dirancang khusus untuk memenuhi kebutuhan bisnis Anda.</p>
-                </div>
-                <div class="service-card fadeindown">
-                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
-                    <h4>Pengembangan Aplikasi Mobile</h4>
-                    <p>Membuat aplikasi seluler yang intuitif dan berkinerja tinggi untuk iOS dan Android.</p>
-                </div>
-                <div class="service-card fadeinleft">
-                    <div class="service-icon"><i class="fas fa-desktop"></i></div>
-                    <h4>Pengembangan Web</h4>
-                    <p>Membangun website yang responsif dan terukur dengan teknologi modern.</p>
-                </div>
-            </div>
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Layanan kami</h2>
+          <p>
+            Tiga layanan utama yang bisa kami kerjakan untuk kebutuhan digital
+            Anda.
+          </p>
         </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <i class="fas fa-code"></i>
+            <h3>Software custom</h3>
+            <p>
+              Solusi perangkat lunak yang dirancang khusus untuk memenuhi
+              kebutuhan bisnis Anda.
+            </p>
+          </article>
+          <article class="service-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Aplikasi mobile</h3>
+            <p>
+              Aplikasi seluler yang intuitif dan berkinerja tinggi untuk iOS dan
+              Android.
+            </p>
+          </article>
+          <article class="service-card">
+            <i class="fas fa-desktop"></i>
+            <h3>Pengembangan web</h3>
+            <p>
+              Website yang responsif dan terukur, dibangun dengan teknologi
+              modern.
+            </p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio-section">
-        <div class="container">
-            <div class="section-title fadeinsizeup">
-                <h2>Portofolio Kami</h2>
-                <h3>Lihat Hasil Kami</h3>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item" id="prodesc1">
-                    <img src="images/1. simpel.png" alt="Project 1">
-                    <div class="portfolio-overlay">
-                        <h4>Simpel IQIS</h4>
-                        <p>Remake lengkap dari sistem manajemen sekolah sim-iqis yang sudah ada.</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" id="prodesc2">
-                    <img src="images/2. halamanutama.png" alt="Project 2">
-                    <div class="portfolio-overlay">
-                        <h4>IQIS Website</h4>
-                        <p>Website untuk kegiatan-kegiatan IQIS.</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" id="prodesc3">
-                    <img src="images/3. masdik.png" alt="Project 3">
-                    <div class="portfolio-overlay">
-                        <h4>Masdik IQIS</h4>
-                        <p>Website khusus masjid pendidikan Ibnul Qayyim Makassar (MASDIK IQIS).</p>
-                    </div>
-                </div>
-            </div>
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Portofolio</h2>
+          <p>Klik salah satu proyek untuk melihat detailnya.</p>
         </div>
+        <div class="portfolio-grid"><!-- dirender dari data.js --></div>
+      </div>
     </section>
 
-    <!-- modal project -->
-     <div id="modproj1" class="modproj1">
-     <div id="modprojcont1" class="modprojcont1">
-    <div class="modhead">
-      <span class="close1">&times;</span>
-      <h2>Simpel IQIS</h2>
-    </div>
-    <div class="modbody">
-        <img src="./images/1. simpel.png" alt="">
-      <p>Pembuatan ulang (remake) lengkap dari sistem manajemen sekolah sim-iqis yang sudah ada.</p>
-      <p>Proyek ini bertujuan untuk memodernisasi tumpukan teknologi, menyajikan antarmuka pengguna (UI) yang intuitif, dan memberikan pengalaman pengguna (UX) yang lebih baik untuk mengelola seluruh data dan proses akademik di lingkungan Ibnul Qayyim Islamic Boarding School.</p>
-    </div>
-    <div class="modfoot">
-      <h3>26/01/2026</h3>
-    </div></div></div>
-
-     <div id="modproj2" class="modproj2">
-         <div id="modprojcont2" class="modprojcont2">
-             <div class="modhead">
-                 <span class="close2">&times;</span>
-                 <h2>IQIS Website</h2>
-                </div>
-                <div class="modbody">
-        <img src="./images/2. halamanutama.png" alt="">
-      <p>Portal resmi tautan informasi dan media sosial seluruh unit pendidikan di bawah naungan IQIS.</p>
-      <p>Mewujudkan generasi Rabbani yang unggul dalam Imtaq dan Iptek berlandaskan Al-Qur'an dan Sunnah.</p>
-    </div>
-    <div class="modfoot">
-      <h3>26/01/2026</h3>
-    </div></div></div>
-
-     <div id="modproj3" class="modproj3">
-     <div id="modprojcont3" class="modprojcont3">
-    <div class="modhead">
-      <span class="close3">&times;</span>
-      <h2>Masdik IQIS</h2>
-    </div>
-    <div class="modbody">
-        <img src="./images/3. masdik.png" alt="">
-      <p>Website khusus masjid pendidikan IQIS untuk informasi seperti kegiatan keagamaan.</p>
-      <!-- <p>Kepuasan pelanggan meningkat sebesar 85%</p> -->
-    </div>
-    <div class="modfoot">
-      <h3>26/01/2026</h3>
-    </div></div></div>
-    <!-- modal project -->
-
-    <!-- Team Section -->
-    <section id="team" class="team-section">
-        <div class="container">
-            <div class="section-title fadeintop">
-                <h2>Tim Kami</h2>
-                <h3>Para Ahli Kami</h3>
-            </div>
-            <div class="team-grid">
-                <div class="team-member fadeinright" id="profdesc1">
-                    <img src="images/placeholdman.jpg" alt="Team Member 1">
-                    <h4>Izhar</h4>
-                    <p>Lead Developer</p>
-                </div>
-                <div class="team-member fadeindown" id="profdesc2">
-                    <img src="images/placeholdman.jpg" alt="Team Member 2">
-                    <h4>Fakhri</h4>
-                    <p>UI/UX Designer</p>
-                </div>
-                <div class="team-member fadeinleft" id="profdesc3">
-                    <img src="images/placeholdman.jpg" alt="Team Member 3">
-                    <h4>Nu'man Nasyar MZ</h4>
-                    <p>Project Manager</p>
-                </div>
-                <div class="team-member fadeinright" id="profdesc4">
-                    <img src="images/placeholdman.jpg" alt="Team Member 4">
-                    <h4>Fayyadh</h4>
-                    <p>Backend Developer</p>
-                </div>
-                <div class="team-member fadeindown" id="profdesc5">
-                    <img src="images/placeholdman.jpg" alt="Team Member 5">
-                    <h4>Uways</h4>
-                    <p>Frontend Developer</p>
-                </div>
-                <div class="team-member fadeinleft" id="profdesc6">
-                    <img src="images/placeholdman.jpg" alt="Team Member 6">
-                    <h4>John KDM</h4>
-                    <p>QA Tester</p>
-                </div>
-            </div>
+    <section id="team" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tim kami</h2>
+          <p>Orang-orang di balik setiap proyek KDM.</p>
         </div>
+        <div class="team-grid"><!-- dirender dari data.js --></div>
+      </div>
     </section>
 
-<!-- profile modal section -->
-
-  <div id="modprof1" class="modprof1">
-      <div id="modprofcont1" class="modprofcont1">
-          <div class="modheadprof">
-        <img src="images/placeholdman.jpg" alt="profile" class="profmodalimg">
-        <h2>Izhar</h2>
-        <span class="closeprof1">&times;</span>
-    </div>
-    <div class="modbodyprof">
-      <p>Sang ketua proyek</p>
-      <p>Memimpin tim menuju kesempurnaan</p>
-    </div>
-    <div class="modfootprof">
-      <h3>Lead Developer</h3>
-    </div></div></div>
-
-  <div id="modprof2" class="modprof2">
-      <div id="modprofcont2" class="modprofcont2">
-          <div class="modheadprof">
-        <img src="images/placeholdman.jpg" alt="profile" class="profmodalimg">
-        <h2>Fakhri</h2>
-        <span class="closeprof2">&times;</span>
-    </div>
-    <div class="modbodyprof">
-      <p>Merancang tampilan website bagi konsumen</p>
-      <p>Desain yang baik menghasilkan experience yang baik</p>
-    </div>
-    <div class="modfootprof">
-      <h3>UI/UX Designer</h3>
-    </div></div></div>
-
-  <div id="modprof3" class="modprof3">
-      <div id="modprofcont3" class="modprofcont3">
-          <div class="modheadprof">
-        <img src="images/placeholdman.jpg" alt="profile" class="profmodalimg">
-        <h2>Nu'man Nasyar MZ</h2>
-        <span class="closeprof3">&times;</span>
-    </div>
-    <div class="modbodyprof">
-      <p>Mengelola dan mengamati perkembangan proyek</p>
-      <p>Manajemen yang baik berdampak pada kelancaran produktivitas</p>
-    </div>
-    <div class="modfootprof">
-      <h3>Project Manager</h3>
-    </div></div></div>
-
-  <div id="modprof4" class="modprof4">
-      <div id="modprofcont4" class="modprofcont4">
-          <div class="modheadprof">
-        <img src="images/placeholdman.jpg" alt="profile" class="profmodalimg">
-        <h2>Fayyadh</h2>
-        <span class="closeprof4">&times;</span>
-    </div>
-    <div class="modbodyprof">
-      <p>Bekerja di balik mata konsumen, membangun framework</p>
-      <p>Mempermudah kerja admin</p>
-    </div>
-    <div class="modfootprof">
-      <h3>Backend Developer</h3>
-    </div></div></div>
-
-  <div id="modprof5" class="modprof5">
-      <div id="modprofcont5" class="modprofcont5">
-          <div class="modheadprof">
-        <img src="images/placeholdman.jpg" alt="profile" class="profmodalimg">
-        <h2>Uways</h2>
-        <span class="closeprof5">&times;</span>
-    </div>
-    <div class="modbodyprof">
-      <p>Mengaplikasikan desain ke dalam tampilan website</p>
-      <p>Menerapkan detail terbaik di dalamnya</p>
-    </div>
-    <div class="modfootprof">
-      <h3>Frontend Developer</h3>
-    </div></div></div>
-
-  <div id="modprof6" class="modprof6">
-      <div id="modprofcont6" class="modprofcont6">
-          <div class="modheadprof">
-        <img src="images/placeholdman.jpg" alt="profile" class="profmodalimg">
-        <h2>John KDM</h2>
-        <span class="closeprof6">&times;</span>
-    </div>
-    <div class="modbodyprof">
-      <p>Ahli dalam menguji bagaimana situs web berjalan sebelum dirilis sepenuhnya</p>
-      <p>Memastikan tidak ada error yang tidak terdeteksi</p>
-    </div>
-    <div class="modfootprof">
-      <h3>QA Tester</h3>
-    </div></div></div>
-<!-- profile modal section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="section-title fadeinsizeup">
-                <h2>Hubungi Kami</h2>
-                <h3>Tetap Terjangkau Kapapun</h3>
-            </div>
-            <div class="contact-form">
-                <form>
-                    <input type="text" name="name" placeholder="Masukkan Nama" required>
-                    <input type="email" name="email" placeholder="Masukkan E-mail" required>
-                    <textarea name="message" placeholder="Masukkan Pesan" required></textarea>
-                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
-                </form>
-            </div>
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="section-head">
+          <h2>Hubungi kami</h2>
+          <p>Ceritakan kebutuhan Anda. Kami akan membalas secepatnya.</p>
+          <!-- TODO: cek alamat, nomor, dan email ke Nu'man (email beda domain dengan kdm.web.id) -->
+          <ul class="contact-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i> Jl. Taman Bunga Sudiang No.2
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+6281341311314">+62 813-4131-1314</a>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:info@kdm.co.id">info@kdm.co.id</a>
+            </li>
+          </ul>
         </div>
+        <!-- TODO: form belum punya backend, pesan belum terkirim ke mana-mana -->
+        <form class="contact-form">
+          <label>Nama<input type="text" name="name" required /></label>
+          <label>Email<input type="email" name="email" required /></label>
+          <label
+            >Pesan<textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Kirim pesan</button>
+        </form>
+      </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-about">
-                    <a href="#home" class="footer-logo">
-                        <img src="images/KDMlogo.png" alt="KDM Logo">
-                        <span class="kdmfooter">Kreasi Digital Mandiri</span>
-                    </a>
-                    <p>Kami membangun kode komprehensif yang dirancang untuk lingkungan bisnis IT kelas atas, memastikan solusi yang estetik dan efisien</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Link Cepat</h4>
-                    <ul>
-                        <li><a href="#about">Tentang Kami</a></li>
-                        <li><a href="#services">Layanan Kami</a></li>
-                        <li><a href="#team">Tim Kami</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4>Lokasi Kami</h4>
-                    <ul>
-                        <li><i class="fas fa-map-marker-alt"></i> Jl. Taman Bunga Sudiang No.2</li>
-                        <li><i class="fas fa-phone-alt"></i> +6281341311314</li>
-                        <li><i class="fas fa-envelope"></i> info@kdm.co.id</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-social">
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-            </div>
-            <div class="footer-bottom">
-                <p>© 2026 Kreasi Digital Mandiri. All Rights Reserved.</p>
-            </div>
-        </div>
+      <div class="container footer-inner">
+        <a href="#home" class="nav-logo">
+          <img src="images/KDMlogo.png" alt="Logo KDM" />
+          <span>Kreasi Digital Mandiri</span>
+        </a>
+        <p>&copy; 2026 Kreasi Digital Mandiri. Hak cipta dilindungi.</p>
+      </div>
     </footer>
+
+    <!-- Modal proyek: satu modal dipakai semua proyek, isinya diisi dari data.js -->
+    <div id="projectModal" class="modal">
+      <div class="modprojcont">
+        <div class="modhead">
+          <span class="modal-close closeproj">&times;</span>
+          <h2 id="projectTitle"></h2>
+        </div>
+        <div class="modbody">
+          <img id="projectImage" src="" alt="" />
+          <div id="projectDesc"></div>
+        </div>
+        <div class="modfoot"><h3 id="projectDate"></h3></div>
+      </div>
+    </div>
+
+    <!-- Modal profil: satu modal dipakai semua anggota tim, isinya diisi dari data.js -->
+    <div id="memberModal" class="modal">
+      <div class="modprofcont">
+        <div class="modheadprof">
+          <img id="memberPhoto" class="profmodalimg" src="" alt="" />
+          <h2 id="memberName"></h2>
+          <span class="modal-close closeprof">&times;</span>
+        </div>
+        <div class="modbodyprof" id="memberBio"></div>
+        <div class="modfootprof"><h3 id="memberRole"></h3></div>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
     <script src="script.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"></script>
-    <script>
-        const hamburger = document.querySelector(".hamburger");
-        const navLinks = document.querySelector(".nav-links");
-
-        hamburger.addEventListener("click", () => {
-            hamburger.classList.toggle("active");
-            navLinks.classList.toggle("active");
-        });
-
-        document.querySelectorAll(".nav-links a").forEach(n => n.addEventListener("click", () => {
-            hamburger.classList.remove("active");
-            navLinks.classList.remove("active");
-        }));
-    </script>
-</body>
+  </body>
 </html>
