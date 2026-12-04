@@ -3,50 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>KDM - Kreasi Digital Mandiri</title>
+    <title>KDM - Kreasi Digital Makassar</title>
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
     <meta
       name="description"
-      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir."
-    />
+      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir." />
 
     <meta property="og:url" content="https://kdm.web.id/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="KDM - Kreasi Digital Mandiri" />
+    <meta property="og:title" content="KDM - Kreasi Digital Makassar" />
     <meta
       property="og:description"
-      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir."
-    />
+      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir." />
     <meta property="og:image" content="https://kdm.web.id/images/KDMlogo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="twitter:domain" content="kdm.web.id" />
     <meta property="twitter:url" content="https://kdm.web.id/" />
-    <meta name="twitter:title" content="KDM - Kreasi Digital Mandiri" />
+    <meta name="twitter:title" content="KDM - Kreasi Digital Makassar" />
     <meta
       name="twitter:description"
-      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir."
-    />
-    <meta
-      name="twitter:image"
-      content="https://kdm.web.id/images/KDMlogo.png"
-    />
+      content="Vendor software engineering berkualitas berdedikasi untuk menyediakan solusi digital mutakhir." />
+    <meta name="twitter:image" content="https://kdm.web.id/images/KDMlogo.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+      rel="stylesheet" />
+    <link rel="stylesheet" href="./vendor/lenis.css" />
     <link rel="stylesheet" href="./style.css" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-    />
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
   </head>
   <body>
-    <nav class="nav">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"></div>
+    <nav class="nav" data-intro-nav>
       <a href="#home" class="nav-logo">
         <img src="images/KDMlogo.png" alt="Logo KDM" />
-        <span>Kreasi Digital Mandiri</span>
+        <span>Kreasi Digital Makassar</span>
       </a>
       <ul class="nav-links">
         <li><a href="#home">Beranda</a></li>
@@ -57,56 +55,80 @@
         <li><a href="#contact">Kontak</a></li>
       </ul>
       <button class="hamburger" aria-label="Buka menu">
-        <span class="bar"></span><span class="bar"></span
-        ><span class="bar"></span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
       </button>
     </nav>
 
     <header id="home" class="hero">
       <div class="container hero-grid">
         <div>
-          <h1>Aplikasi dan website yang rapi, kuat, dan mudah dipakai.</h1>
-          <p class="hero-lead">
-            Kreasi Digital Mandiri (KDM) adalah vendor software engineering.
-            Developer dan designer kami bekerja satu tim untuk membangun
-            aplikasi web dan mobile sesuai kebutuhan klien.
+          <h1>
+            Aplikasi dan website yang
+            <span class="mark">rapi, kuat, dan mudah dipakai.</span>
+          </h1>
+          <p class="hero-lead" data-intro>
+            Kreasi Digital Makassar (KDM) adalah vendor software engineering. Developer dan designer
+            kami bekerja satu tim untuk membangun aplikasi web dan mobile sesuai kebutuhan klien.
           </p>
-          <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-primary">Lihat portofolio</a>
-            <a href="#contact" class="btn btn-ghost">Hubungi kami</a>
+          <div class="hero-actions" data-intro>
+            <a href="#portfolio" class="btn btn-primary" data-magnetic>Lihat portofolio</a>
+            <a href="#contact" class="btn btn-ghost" data-magnetic>Hubungi kami</a>
           </div>
         </div>
-        <aside class="hero-panel" aria-label="Proyek yang sudah dikerjakan">
-          <h2>Proyek yang sudah kami kerjakan</h2>
-          <!-- TODO: samakan dengan daftar di data.js kalau proyek bertambah -->
-          <a href="#portfolio"
-            ><strong>Simpel IQIS</strong
-            ><span>Sistem manajemen sekolah</span></a
+        <div class="hero-side" data-intro>
+          <span class="chip c1" data-depth="1.6" aria-hidden="true"
+            ><i class="fas fa-code"></i> Web</span
           >
-          <a href="#portfolio"
-            ><strong>IQIS Website</strong
-            ><span>Portal informasi unit pendidikan</span></a
+          <span class="chip c2" data-depth="-1.2" aria-hidden="true"
+            ><i class="fas fa-mobile-alt"></i> Mobile</span
           >
-          <a href="#portfolio"
-            ><strong>Masdik IQIS</strong
-            ><span>Website masjid pendidikan</span></a
+          <span class="chip c3" data-depth="1.2" aria-hidden="true"
+            ><i class="fas fa-pencil-ruler"></i> UI/UX</span
           >
-        </aside>
+          <aside class="hero-panel" data-depth="-0.6" aria-label="Proyek yang sudah dikerjakan">
+            <h2>Proyek yang sudah kami kerjakan</h2>
+            <!-- TODO: samakan dengan daftar di data.js kalau proyek bertambah -->
+            <a href="#portfolio"
+              ><strong>Simpel IQIS</strong><span>Sistem manajemen sekolah</span></a
+            >
+            <a href="#portfolio"
+              ><strong>IQIS Website</strong><span>Portal informasi unit pendidikan</span></a
+            >
+            <a href="#portfolio"
+              ><strong>Masdik IQIS</strong><span>Website masjid pendidikan</span></a
+            >
+          </aside>
+        </div>
       </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span>Scroll</div>
+      <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,40 C240,90 480,0 720,40 C960,80 1200,0 1440,40 C1680,80 1920,0 2160,40 C2400,80 2640,0 2880,40 L2880,80 L0,80 Z" />
+      </svg>
     </header>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Software custom</span><span>Aplikasi mobile</span><span>Pengembangan web</span
+        ><span>UI/UX design</span><span>Quality assurance</span> <span>Software custom</span
+        ><span>Aplikasi mobile</span><span>Pengembangan web</span><span>UI/UX design</span
+        ><span>Quality assurance</span> <span>Software custom</span><span>Aplikasi mobile</span
+        ><span>Pengembangan web</span><span>UI/UX design</span><span>Quality assurance</span>
+        <span>Software custom</span><span>Aplikasi mobile</span><span>Pengembangan web</span
+        ><span>UI/UX design</span><span>Quality assurance</span>
+      </div>
+    </div>
 
     <section id="about" class="section">
       <div class="container about-grid">
         <div class="section-head">
           <h2>Tentang KDM</h2>
           <p>
-            KDM adalah vendor software engineering yang berdedikasi menyediakan
-            solusi digital mutakhir. Kami mengikuti perkembangan teknologi
-            supaya produk yang kami buat membantu klien tetap unggul di
-            lingkungan bisnis yang bergerak cepat.
+            KDM adalah vendor software engineering yang berdedikasi menyediakan solusi digital
+            mutakhir. Kami mengikuti perkembangan teknologi supaya produk yang kami buat membantu
+            klien tetap unggul di lingkungan bisnis yang bergerak cepat.
           </p>
         </div>
-        <!-- TODO: tiga poin ini draf, minta konfirmasi ke Nu'man -->
         <ul class="pillars">
           <li>
             <h3>Estetik</h3>
@@ -124,39 +146,37 @@
       </div>
     </section>
 
+    <section class="stats" aria-label="Angka singkat KDM">
+      <div class="container stats-grid">
+        <div><strong data-count="projects">0</strong><span>Proyek dikerjakan</span></div>
+        <div><strong data-count="team">0</strong><span>Anggota tim</span></div>
+        <div><strong data-count="3">0</strong><span>Layanan utama</span></div>
+      </div>
+    </section>
+
     <section id="services" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <h2>Layanan kami</h2>
-          <p>
-            Tiga layanan utama yang bisa kami kerjakan untuk kebutuhan digital
-            Anda.
-          </p>
+          <p>Tiga layanan utama yang bisa kami kerjakan untuk kebutuhan digital Anda.</p>
         </div>
         <div class="services-grid">
           <article class="service-card">
             <i class="fas fa-code"></i>
             <h3>Software custom</h3>
             <p>
-              Solusi perangkat lunak yang dirancang khusus untuk memenuhi
-              kebutuhan bisnis Anda.
+              Solusi perangkat lunak yang dirancang khusus untuk memenuhi kebutuhan bisnis Anda.
             </p>
           </article>
           <article class="service-card">
             <i class="fas fa-mobile-alt"></i>
             <h3>Aplikasi mobile</h3>
-            <p>
-              Aplikasi seluler yang intuitif dan berkinerja tinggi untuk iOS dan
-              Android.
-            </p>
+            <p>Aplikasi seluler yang intuitif dan berkinerja tinggi untuk iOS dan Android.</p>
           </article>
           <article class="service-card">
             <i class="fas fa-desktop"></i>
             <h3>Pengembangan web</h3>
-            <p>
-              Website yang responsif dan terukur, dibangun dengan teknologi
-              modern.
-            </p>
+            <p>Website yang responsif dan terukur, dibangun dengan teknologi modern.</p>
           </article>
         </div>
       </div>
@@ -169,6 +189,7 @@
           <p>Klik salah satu proyek untuk melihat detailnya.</p>
         </div>
         <div class="portfolio-grid"><!-- dirender dari data.js --></div>
+        <div class="hs-progress" aria-hidden="true"><span data-hscroll-bar></span></div>
       </div>
     </section>
 
@@ -187,11 +208,8 @@
         <div class="section-head">
           <h2>Hubungi kami</h2>
           <p>Ceritakan kebutuhan Anda. Kami akan membalas secepatnya.</p>
-          <!-- TODO: cek alamat, nomor, dan email ke Nu'man (email beda domain dengan kdm.web.id) -->
           <ul class="contact-list">
-            <li>
-              <i class="fas fa-map-marker-alt"></i> Jl. Taman Bunga Sudiang No.2
-            </li>
+            <li><i class="fas fa-map-marker-alt"></i> Jl. Taman Bunga Sudiang No.2</li>
             <li>
               <i class="fas fa-phone-alt"></i>
               <a href="tel:+6281341311314">+62 813-4131-1314</a>
@@ -201,14 +219,27 @@
               <a href="mailto:info@kdm.co.id">info@kdm.co.id</a>
             </li>
           </ul>
+          <!-- TODO: ganti href="#" dengan link akun media sosial KDM -->
+          <ul class="socials">
+            <li>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </li>
+          </ul>
         </div>
         <!-- TODO: form belum punya backend, pesan belum terkirim ke mana-mana -->
         <form class="contact-form">
           <label>Nama<input type="text" name="name" required /></label>
           <label>Email<input type="email" name="email" required /></label>
-          <label
-            >Pesan<textarea name="message" rows="5" required></textarea>
-          </label>
+          <label>Pesan<textarea name="message" rows="5" required></textarea></label>
           <button type="submit" class="btn btn-primary">Kirim pesan</button>
         </form>
       </div>
@@ -218,14 +249,14 @@
       <div class="container footer-inner">
         <a href="#home" class="nav-logo">
           <img src="images/KDMlogo.png" alt="Logo KDM" />
-          <span>Kreasi Digital Mandiri</span>
+          <span>Kreasi Digital Makassar</span>
         </a>
-        <p>&copy; 2026 Kreasi Digital Mandiri. Hak cipta dilindungi.</p>
+        <p>&copy; 2026 Kreasi Digital Makassar. Hak cipta dilindungi.</p>
       </div>
     </footer>
 
     <!-- Modal proyek: satu modal dipakai semua proyek, isinya diisi dari data.js -->
-    <div id="projectModal" class="modal">
+    <div id="projectModal" class="modal" data-lenis-prevent>
       <div class="modprojcont">
         <div class="modhead">
           <span class="modal-close closeproj">&times;</span>
@@ -240,7 +271,7 @@
     </div>
 
     <!-- Modal profil: satu modal dipakai semua anggota tim, isinya diisi dari data.js -->
-    <div id="memberModal" class="modal">
+    <div id="memberModal" class="modal" data-lenis-prevent>
       <div class="modprofcont">
         <div class="modheadprof">
           <img id="memberPhoto" class="profmodalimg" src="" alt="" />
@@ -252,7 +283,11 @@
       </div>
     </div>
 
+    <script src="vendor/gsap.min.js"></script>
+    <script src="vendor/ScrollTrigger.min.js"></script>
+    <script src="vendor/lenis.min.js"></script>
     <script src="data.js"></script>
     <script src="script.js"></script>
+    <script src="motion.js"></script>
   </body>
 </html>

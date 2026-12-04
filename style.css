@@ -14,17 +14,19 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
 }
+
 html {
   scroll-padding-top: 5rem;
 }
 
 body {
-  font-family: "Figtree", system-ui, sans-serif;
+  font-family: 'Figtree', system-ui, sans-serif;
   color: var(--ink);
   background: var(--white);
   line-height: 1.6;
@@ -34,18 +36,22 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: "Bricolage Grotesque", "Figtree", sans-serif;
+  font-family: 'Bricolage Grotesque', 'Figtree', sans-serif;
   line-height: 1.15;
 }
+
 a {
   color: inherit;
 }
+
 ul {
   list-style: none;
 }
+
 img {
   max-width: 100%;
 }
+
 :focus-visible {
   outline: 3px solid var(--amber);
   outline-offset: 2px;
@@ -56,20 +62,25 @@ img {
   margin: 0 auto;
   padding: 0 1.5rem;
 }
+
 .section {
   padding: 5rem 0;
 }
+
 .section-alt {
   background: var(--paper);
 }
+
 .section-head {
   max-width: 560px;
   margin-bottom: 2.5rem;
 }
+
 .section-head h2 {
   font-size: clamp(1.8rem, 3.5vw, 2.4rem);
   margin-bottom: 0.75rem;
 }
+
 .section-head p {
   color: var(--muted);
 }
@@ -81,29 +92,35 @@ img {
   border-radius: 6px;
   border: 2px solid transparent;
   font:
-    600 1rem "Figtree",
+    600 1rem 'Figtree',
     sans-serif;
   text-decoration: none;
   cursor: pointer;
 }
+
 .btn-primary {
   background: var(--amber);
   color: var(--forest);
 }
+
 .btn-primary:hover {
   background: #ffc552;
 }
+
 .btn-ghost {
   border-color: rgba(246, 247, 243, 0.5);
   color: var(--paper);
 }
+
 .btn-ghost:hover {
   border-color: var(--paper);
 }
+
 .contact-form .btn-primary {
   background: var(--forest);
   color: var(--paper);
 }
+
 .contact-form .btn-primary:hover {
   background: var(--leaf);
 }
@@ -120,31 +137,37 @@ img {
   background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
+
 .nav-logo {
   display: flex;
   align-items: center;
   gap: 0.6rem;
   text-decoration: none;
   font:
-    800 1.1rem "Bricolage Grotesque",
+    800 1.1rem 'Bricolage Grotesque',
     sans-serif;
 }
+
 .nav-logo img {
   width: 40px;
 }
+
 .nav-links {
   display: flex;
   gap: 1.75rem;
 }
+
 .nav-links a {
   text-decoration: none;
   font-weight: 500;
   padding: 0.25rem 0;
   border-bottom: 2px solid transparent;
 }
+
 .nav-links a:hover {
   border-color: var(--leaf);
 }
+
 .hamburger {
   display: none;
   background: none;
@@ -152,6 +175,7 @@ img {
   padding: 0.5rem;
   cursor: pointer;
 }
+
 .bar {
   display: block;
   width: 24px;
@@ -167,12 +191,13 @@ img {
 .hero {
   position: relative;
   isolation: isolate;
-  background: url("images/iqis.jpg") center 45% / cover no-repeat;
+  background: url('images/iqis.jpg') center 45% / cover no-repeat;
   color: var(--paper);
   padding: 5.5rem 0;
 }
+
 .hero::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -183,29 +208,34 @@ img {
     rgba(7, 35, 26, 0.62) 100%
   );
 }
+
 .hero-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
   gap: 3.5rem;
   align-items: center;
 }
+
 .hero h1 {
   font-size: clamp(2.2rem, 5vw, 3.6rem);
   font-weight: 800;
   letter-spacing: -0.02em;
   margin-bottom: 1.25rem;
 }
+
 .hero-lead {
   max-width: 520px;
   font-size: 1.1rem;
   color: #ffffff;
   margin-bottom: 2rem;
 }
+
 .hero-actions {
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 .hero-panel {
   border: 1px solid rgba(246, 247, 243, 0.35);
   border-radius: 14px;
@@ -214,27 +244,32 @@ img {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
   backdrop-filter: blur(6px);
 }
+
 .hero-panel h2 {
   font-size: 1.05rem;
   font-weight: 600;
   margin-bottom: 0.75rem;
   color: #ffffff;
 }
+
 .hero-panel a {
   display: block;
   padding: 0.9rem 0;
   border-top: 1px solid rgba(246, 247, 243, 0.18);
   text-decoration: none;
 }
+
 .hero-panel a:hover strong {
   color: var(--amber);
 }
+
 .hero-panel strong {
   display: block;
   font:
-    700 1.15rem "Bricolage Grotesque",
+    700 1.15rem 'Bricolage Grotesque',
     sans-serif;
 }
+
 .hero-panel span {
   font-size: 0.95rem;
   color: #cfe0d6;
@@ -247,24 +282,29 @@ img {
   gap: 3rem;
   align-items: start;
 }
+
 .about-grid .section-head {
   margin-bottom: 0;
   max-width: none;
 }
+
 .pillars {
   display: grid;
   gap: 1rem;
 }
+
 .pillars li {
   padding: 1.1rem 1.25rem;
   border-left: 4px solid var(--leaf);
   background: var(--paper);
   border-radius: 0 10px 10px 0;
 }
+
 .pillars h3 {
   font-size: 1.15rem;
   margin-bottom: 0.2rem;
 }
+
 .pillars p {
   color: var(--muted);
 }
@@ -277,21 +317,25 @@ img {
   gap: 1.5rem;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 }
+
 .service-card {
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 1.75rem;
 }
+
 .service-card i {
   font-size: 1.5rem;
   color: var(--leaf);
   margin-bottom: 1rem;
 }
+
 .service-card h3 {
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
 }
+
 .service-card p {
   color: var(--muted);
 }
@@ -306,26 +350,32 @@ img {
   background: var(--white);
   cursor: pointer;
 }
+
 .portfolio-item:hover {
   border-color: var(--leaf);
 }
+
 .portfolio-item img {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-bottom: 1px solid var(--line);
 }
+
 .portfolio-overlay {
   padding: 1.25rem;
 }
+
 .portfolio-overlay h4 {
   font-size: 1.2rem;
   margin-bottom: 0.4rem;
 }
+
 .portfolio-overlay p {
   color: var(--muted);
   margin-bottom: 0.75rem;
 }
+
 .portfolio-overlay .more {
   font-weight: 600;
   color: var(--leaf);
@@ -335,6 +385,7 @@ img {
 .team-grid {
   grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
 }
+
 .team-member {
   cursor: pointer;
   padding: 1.25rem 1rem;
@@ -343,9 +394,11 @@ img {
   border-radius: 12px;
   text-align: center;
 }
+
 .team-member:hover {
   border-color: var(--leaf);
 }
+
 .team-member img {
   width: 96px;
   height: 96px;
@@ -354,9 +407,11 @@ img {
   background: var(--line);
   margin-bottom: 0.75rem;
 }
+
 .team-member h4 {
   font-size: 1.05rem;
 }
+
 .team-member p {
   color: var(--muted);
   font-size: 0.95rem;
@@ -369,24 +424,57 @@ img {
   gap: 3rem;
   align-items: start;
 }
+
 .contact-grid .section-head {
   margin-bottom: 0;
 }
+
 .contact-list {
   margin-top: 1.5rem;
   display: grid;
   gap: 0.75rem;
 }
+
 .contact-list i {
   width: 1.5rem;
   color: var(--leaf);
 }
+
 .contact-list a {
   text-decoration: none;
 }
+
 .contact-list a:hover {
   text-decoration: underline;
 }
+
+.socials {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--leaf);
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.socials a:hover {
+  background: var(--leaf);
+  border-color: var(--leaf);
+  color: var(--white);
+}
+
 .contact-form {
   display: grid;
   gap: 1rem;
@@ -395,21 +483,24 @@ img {
   border: 1px solid var(--line);
   border-radius: 12px;
 }
+
 .contact-form label {
   display: grid;
   gap: 0.35rem;
   font-weight: 600;
 }
+
 .contact-form input,
 .contact-form textarea {
   font:
-    400 1rem "Figtree",
+    400 1rem 'Figtree',
     sans-serif;
   padding: 0.7rem 0.85rem;
   border: 1px solid #b9c4bc;
   border-radius: 6px;
   background: var(--white);
 }
+
 .contact-form button {
   justify-self: start;
 }
@@ -420,6 +511,7 @@ img {
   color: #cfe0d6;
   padding: 2rem 0;
 }
+
 .footer-inner {
   display: flex;
   align-items: center;
@@ -427,9 +519,11 @@ img {
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 .footer .nav-logo {
   color: var(--paper);
 }
+
 .footer p {
   font-size: 0.9rem;
 }
@@ -443,6 +537,7 @@ img {
   overflow: auto;
   background: rgba(14, 59, 46, 0.6);
 }
+
 .modprojcont,
 .modprofcont {
   width: min(560px, 92%);
@@ -451,6 +546,7 @@ img {
   border-radius: 14px;
   overflow: hidden;
 }
+
 .modhead,
 .modheadprof {
   display: flex;
@@ -460,47 +556,55 @@ img {
   background: var(--forest);
   color: var(--paper);
 }
+
 .modhead h2,
 .modheadprof h2 {
   flex: 1;
   font-size: 1.3rem;
 }
+
 .modal-close {
   order: 2;
   font-size: 1.9rem;
   line-height: 1;
   cursor: pointer;
 }
+
 .profmodalimg {
   width: 48px;
   height: 48px;
   border-radius: 12px;
   object-fit: cover;
 }
+
 .modbody,
 .modbodyprof {
   padding: 1.25rem;
 }
+
 .modbody img {
   width: 100%;
   border-radius: 8px;
   margin-bottom: 1rem;
   border: 1px solid var(--line);
 }
+
 .modbody p,
 .modbodyprof p {
   margin-bottom: 0.75rem;
 }
+
 .modfoot,
 .modfootprof {
   padding: 0.75rem 1.25rem;
   border-top: 1px solid var(--line);
   color: var(--muted);
 }
+
 .modfoot h3,
 .modfootprof h3 {
   font:
-    500 0.95rem "Figtree",
+    500 0.95rem 'Figtree',
     sans-serif;
 }
 
@@ -509,6 +613,7 @@ img {
   .hamburger {
     display: block;
   }
+
   .nav-links {
     position: absolute;
     top: 100%;
@@ -520,34 +625,695 @@ img {
     border-bottom: 1px solid var(--line);
     display: none;
   }
+
   .nav-links.active {
     display: flex;
   }
+
   .nav-links a {
     display: block;
     padding: 0.9rem 1.5rem;
     border: 0;
     border-top: 1px solid var(--line);
   }
+
   .hamburger.active .bar:nth-child(1) {
     transform: translateY(8px) rotate(45deg);
   }
+
   .hamburger.active .bar:nth-child(2) {
     opacity: 0;
   }
+
   .hamburger.active .bar:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
   }
+
   .hero {
     padding: 3.5rem 0;
   }
+
   .hero-grid,
   .about-grid,
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+
   .section {
     padding: 3.5rem 0;
+  }
+}
+
+/* =====================================================================
+   ANIMASI & EFEK (ditambahkan)
+   Semua animasi dimatikan otomatis lewat prefers-reduced-motion di bawah.
+   ===================================================================== */
+
+/* Progress scroll di atas halaman */
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  z-index: 200;
+  background: linear-gradient(90deg, var(--leaf), var(--amber));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+/* Navbar: blur + bayangan saat di-scroll, link aktif bergaris */
+.nav {
+  transition:
+    box-shadow 0.3s,
+    background 0.3s;
+}
+
+.nav.scrolled {
+  background: rgba(246, 247, 243, 0.88);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 24px rgba(14, 59, 46, 0.1);
+}
+
+.nav-links a {
+  position: relative;
+  border-bottom: 0;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  background: var(--leaf);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  transform: scaleX(1);
+}
+
+/* Tombol: naik sedikit + kilau */
+.btn {
+  position: relative;
+  overflow: hidden;
+  transition:
+    translate 0.2s,
+    box-shadow 0.2s,
+    background 0.2s,
+    border-color 0.2s;
+}
+
+.btn:hover {
+  translate: 0 -3px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+  translate: 0 0;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  transform: skewX(-20deg);
+}
+
+.btn:hover::after {
+  left: 130%;
+  transition: left 0.7s;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  overflow: hidden;
+  padding-bottom: 8rem;
+}
+
+@keyframes drift1 {
+  to {
+    transform: translate(90px, 60px) scale(1.2);
+  }
+}
+
+/* Stabilo yang tersapu di bawah kata kunci */
+.mark {
+  background: linear-gradient(var(--amber), var(--amber)) 0 92% / 0% 0.28em no-repeat;
+  animation: sweep 1.2s 1.5s cubic-bezier(0.6, 0, 0.2, 1) forwards;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@keyframes sweep {
+  to {
+    background-size: 100% 0.28em;
+  }
+}
+
+/* Panel + chip melayang */
+.hero-side {
+  position: relative;
+}
+
+.hero-panel {
+  animation: floaty 7s ease-in-out infinite;
+}
+
+@keyframes floaty {
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+.hero-panel a {
+  transition:
+    padding-left 0.25s,
+    background 0.25s;
+}
+
+.hero-panel a:hover {
+  padding-left: 0.6rem;
+}
+
+.chip {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: var(--white);
+  color: var(--forest);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+  animation: bob 5s ease-in-out infinite;
+}
+
+.chip i {
+  color: var(--leaf);
+}
+
+.c1 {
+  top: -18px;
+  right: 14px;
+}
+
+.c2 {
+  bottom: -20px;
+  left: 28px;
+  animation-delay: -1.7s;
+  animation-duration: 6s;
+}
+
+.c3 {
+  bottom: -20px;
+  right: 30px;
+  animation-delay: -3.2s;
+  animation-duration: 5.5s;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    translate: 0 0;
+    rotate: -2deg;
+  }
+
+  50% {
+    translate: 0 -12px;
+    rotate: 2deg;
+  }
+}
+
+/* Gelombang pemisah (bergeser terus) */
+.wave {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 200%;
+  height: 70px;
+  fill: var(--white);
+  animation: waveMove 14s linear infinite;
+}
+
+@keyframes waveMove {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Marquee ---------- */
+.marquee {
+  overflow: hidden;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee span {
+  display: inline-flex;
+  align-items: center;
+  font:
+    800 1.35rem 'Bricolage Grotesque',
+    sans-serif;
+  color: var(--forest);
+  white-space: nowrap;
+}
+
+.marquee span::after {
+  content: '✦';
+  margin: 0 1.75rem;
+  color: var(--amber);
+  font-size: 1rem;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Statistik ---------- */
+.stats {
+  position: relative;
+  overflow: hidden;
+  background: var(--forest);
+  color: var(--paper);
+  padding: 3.5rem 0;
+}
+
+.stats::before {
+  content: '';
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: var(--leaf);
+  filter: blur(90px);
+  opacity: 0.5;
+  top: -220px;
+  left: 20%;
+  animation: drift1 14s ease-in-out infinite alternate;
+}
+
+.stats-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  font:
+    800 clamp(2.4rem, 6vw, 3.8rem) 'Bricolage Grotesque',
+    sans-serif;
+  color: var(--amber);
+  line-height: 1;
+}
+
+.stats span {
+  color: #cfe0d6;
+}
+
+/* ---------- Kartu: spotlight mengikuti kursor + angkat ---------- */
+.service-card,
+.portfolio-item,
+.team-member,
+.pillars li {
+  position: relative;
+  transition:
+    translate 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 0.35s,
+    border-color 0.3s;
+}
+
+.service-card::before,
+.portfolio-item::before,
+.team-member::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(27, 122, 72, 0.14),
+    transparent 70%
+  );
+}
+
+.service-card:hover::before,
+.portfolio-item:hover::before,
+.team-member:hover::before {
+  opacity: 1;
+}
+
+.service-card:hover,
+.portfolio-item:hover,
+.team-member:hover {
+  translate: 0 -8px;
+  box-shadow: 0 18px 34px rgba(14, 59, 46, 0.14);
+}
+
+.pillars li:hover {
+  translate: 8px 0;
+  box-shadow: 0 8px 20px rgba(14, 59, 46, 0.1);
+}
+
+.service-card i {
+  display: inline-grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  border-radius: 14px;
+  background: rgba(27, 122, 72, 0.1);
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background 0.3s,
+    color 0.3s;
+}
+
+.service-card:hover i {
+  transform: rotate(-10deg) scale(1.15);
+  background: var(--leaf);
+  color: var(--white);
+}
+
+.portfolio-item {
+  overflow: hidden;
+}
+
+.portfolio-item img {
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.08);
+}
+
+.portfolio-item {
+  /* gambar zoom tapi tetap terpotong rapi di dalam kartu */
+  isolation: isolate;
+}
+
+.portfolio-overlay .more::after {
+  content: '→';
+  margin-left: 0.4em;
+  display: inline-block;
+  transition: transform 0.25s;
+}
+
+.portfolio-item:hover .more::after {
+  transform: translateX(6px);
+}
+
+.team-member img {
+  transition:
+    transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-radius 0.5s;
+}
+
+.team-member:hover img {
+  transform: scale(1.08) rotate(-3deg);
+  border-radius: 50%;
+}
+
+/* Ikon kontak & form */
+.contact-list li {
+  transition: translate 0.25s;
+}
+
+.contact-list li:hover {
+  translate: 6px 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 0;
+  border-color: var(--leaf);
+  box-shadow: 0 0 0 4px rgba(27, 122, 72, 0.18);
+}
+
+/* ---------- Modal beranimasi ---------- */
+.modal {
+  display: block;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.3s,
+    visibility 0s 0.3s;
+}
+
+.modal.open {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+
+.modprojcont,
+.modprofcont {
+  transform: translateY(40px) scale(0.94);
+  transition: transform 0.4s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.modal.open .modprojcont,
+.modal.open .modprofcont {
+  transform: none;
+}
+
+.modal-close {
+  transition: transform 0.3s;
+}
+
+.modal-close:hover {
+  transform: rotate(90deg) scale(1.15);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 800px) {
+  .hero {
+    padding-bottom: 6rem;
+  }
+
+  .chip {
+    display: none;
+  }
+
+  .stats-grid {
+    gap: 0.75rem;
+  }
+
+  .stats span {
+    font-size: 0.85rem;
+  }
+}
+
+/* Hormati pengguna yang mematikan animasi di perangkatnya */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .mark {
+    background-size: 100% 0.28em;
+  }
+}
+
+/* =====================================================================
+   SINEMATIK (diport dari teknik smkit-iqis-landing-page: Lenis + GSAP)
+   Aturan: state awal HANYA dipasang oleh GSAP (gsap.from), bukan CSS,
+   jadi kalau JS/animasi mati semua konten tetap terlihat.
+   ===================================================================== */
+
+/* Elemen yang sedang di-tween GSAP: matikan CSS transition biar tidak berebut */
+.is-tweening {
+  transition: none !important;
+}
+
+/* Headline per-kata dengan topeng */
+.split-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.split-word > * {
+  display: inline-block;
+}
+
+.split-word--pad {
+  padding-bottom: 0.16em;
+  margin-bottom: -0.16em;
+}
+
+/* Petunjuk scroll: garis menetes */
+.scroll-hint {
+  position: absolute;
+  right: 2rem;
+  bottom: 5.5rem;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  writing-mode: vertical-rl;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(246, 247, 243, 0.65);
+}
+
+.scroll-hint > span {
+  width: 1px;
+  height: 56px;
+  background: linear-gradient(var(--amber), transparent);
+  transform-origin: top;
+  animation: drip 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes drip {
+  0% {
+    transform: scaleY(0);
+  }
+
+  50% {
+    transform: scaleY(1);
+  }
+
+  100% {
+    transform: scaleY(1);
+    opacity: 0;
+  }
+}
+
+/* Portofolio: di desktop di-pin & digeser horizontal (kelas dipasang oleh JS) */
+.hs-progress {
+  display: none;
+}
+
+.is-hscroll {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  padding: 3rem 0;
+}
+
+.is-hscroll .portfolio-grid {
+  display: flex;
+  width: max-content;
+  gap: 2rem;
+}
+
+.is-hscroll .portfolio-item {
+  flex: none;
+  width: min(520px, 42vw);
+}
+
+.is-hscroll .hs-progress {
+  display: block;
+  height: 3px;
+  margin-top: 2.5rem;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.is-hscroll .hs-progress span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--leaf), var(--amber));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+/* Kursor kustom (hanya pointer halus) */
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 300;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    width 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    height 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    margin 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s;
+}
+
+@media (pointer: fine) {
+  .cursor.is-ready {
+    opacity: 1;
+  }
+}
+
+.cursor.is-hover {
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+}
+
+@media (pointer: coarse) {
+  .cursor {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .scroll-hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor,
+  .scroll-hint {
+    display: none;
   }
 }
